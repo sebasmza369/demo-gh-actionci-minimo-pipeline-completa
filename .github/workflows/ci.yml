@@ -111,7 +111,7 @@ jobs:
         run: docker build -t demo-512:${{ github.sha }} .
 
       - name: Scan image (Trivy)
-        uses: aquasecurity/trivy-action@0.33.1
+        uses: aquasecurity/trivy-action@v0.36.0
         with:
           scan-type: 'image'
           image-ref: 'demo-512:${{ github.sha }}'
